@@ -7,6 +7,7 @@ int main() {
     printf("Average of the three numbers = %.2f\n", average);
     return 0;
 }
+
 Output- 
 Enter three numbers: 10 20 30
 Average of the three numbers = 20.00
