@@ -23,3 +23,8 @@ int main() {
     printf("Number of lines in the file = %d\n", lineCount);
     return 0;
 }
+
+Output-
+Hello
+Welcome to C programming
+File Handling
