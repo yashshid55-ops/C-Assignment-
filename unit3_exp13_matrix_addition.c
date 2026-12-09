@@ -28,3 +28,18 @@ int main() {
     }
     return 0;
 }
+
+Output- 
+Enter number of rows and columns: 2 2
+
+Enter elements of matrix A:
+1 2
+3 4
+
+Enter elements of matrix B:
+5 6
+7 8
+
+Resultant Matrix (A + B):
+6    8
+10   12
