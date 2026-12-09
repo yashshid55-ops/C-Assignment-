@@ -10,3 +10,8 @@ int main() {
     printf("After swapping: a = %d, b = %d\n", a, b);
     return 0;
 }
+
+Output-
+Enter two numbers: 10 20
+Before swapping: a = 10, b = 20
+After swapping: a = 20, b = 10
