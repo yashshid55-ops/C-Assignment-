@@ -11,3 +11,7 @@ int main() {
         printf("The number is Zero\n");
     return 0;
 }
+
+Output-
+Enter a number: 10
+10 is Positive
