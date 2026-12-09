@@ -20,3 +20,7 @@ long factorial(int n) {
         fact = fact * i;
     return fact;
 }
+
+Output-
+Enter a number: 5
+Factorial of 5 = 120
