@@ -15,3 +15,6 @@ int main() {
        they are purely for documentation purposes. */
     return 0;
 }
+
+Output-
+The value of num is: 10
