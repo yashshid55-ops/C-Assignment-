@@ -30,3 +30,15 @@ int main() {
     printf("Average     : %.2f\n", average);
     return 0;
 }
+
+Output-
+Enter roll number: 101
+Enter name: Yash
+Enter marks in 3 subjects: 80 75 90
+
+--- Student Details ---
+Roll Number : 101
+Name        : Yash
+Marks       : 80.00, 75.00, 90.00
+Total Marks : 245.00
+Average     : 81.67
