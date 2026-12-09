@@ -29,3 +29,28 @@ int main() {
     }
     return 0;
 }
+
+Output-
+Enter number of employees: 2
+
+Enter details of employee 1:
+Employee ID: 101
+Name: Rahul
+Salary: 25000
+
+Enter details of employee 2:
+Employee ID: 102
+Name: Amit
+Salary: 30000
+
+--- Employee Details ---
+
+Employee 1:
+ID     : 101
+Name   : Rahul
+Salary : 25000.00
+
+Employee 2:
+ID     : 102
+Name   : Amit
+Salary : 30000.00
